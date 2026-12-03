@@ -1,0 +1,42 @@
+1. Superdense coding
+[ok] four encoded states are orthonormal (max |G - I|): 2.22044604925e-16 (expected 0, tol 1e-12)
+[ok] travelling qubit is I/2 for every message (max dev): 1.11022302463e-16 (expected 0, tol 1e-12)
+2. Teleportation
+[ok] each of the four outcomes has probability 1/4 (max dev, 200 random states): 1.94289029309e-16 (expected 0, tol 1e-12)
+[ok] fidelity 1 after the correction (max dev): 8.881784197e-16 (expected 0, tol 1e-12)
+[ok] Bob's qubit without the two bits is I/2 (max dev): 3.88614024326e-16 (expected 0, tol 1e-12)
+3. Three distinguishable messages
+[ok] log2(3): 1.58496250072 (expected 1.5849625007, tol 1e-09)
+4. Trade-off between conjugate bases: g(x) = 1/2 + sqrt(x(1-x))
+[ok] intermediate-basis measurement gives (x, g(x)) (max dev, 51 points): 6.38378239159e-16 (expected 0, tol 1e-12)
+[ok] fixed point 1 - g(x*) = x* at x* = 1/2 - 1/sqrt(8): 0.146446609407 (expected 0.146446609407, tol 1e-12)
+[ok] x* equals sin^2(pi/8): 0.146446609407 (expected 0.146446609407, tol 1e-12)
+[ok] x* equals 1 - F with F = 1/2 + sqrt(1/8) (Bruss et al. 2000): 0.146446609407 (expected 0.146446609407, tol 1e-12)
+    x* = 0.146447
+[ok] measure a qubit in one basis and send what was found: fidelity averaged over all states: 0.66666666461 (expected 0.666666666667, tol 1e-08)
+[ok] fidelity that leaves an error x*: 1 - x* = (1 + 1/sqrt(2))/2: 0.853553390593 (expected 0.853553390593, tol 1e-12)
+    ping-pong, one bit: 7 values of d from 0.0 to 0.5
+[ok] ping-pong SDP optimum vs g(d) (max abs diff): 3.89999999961e-07 (expected 0, tol 1e-05)
+    certified deletion, one qubit: 9 values of delta from 0.0 to 0.4
+[ok] deletion SDP optimum vs g(delta) (max abs diff): 3.51045552627e-08 (expected 0, tol 1e-05)
+5. Holevo quantity chi = S(rho) - sum p_i S(rho_i), in bits, in three cases
+[ok] (a) the 2^1 orthogonal states of 1 qubit(s): chi: 1 (expected 1, tol 1e-12)
+[ok] (a) the 2^2 orthogonal states of 2 qubit(s): chi: 2 (expected 2, tol 1e-12)
+[ok] (a) the 2^3 orthogonal states of 3 qubit(s): chi: 3 (expected 3, tol 1e-12)
+[ok] (a) the 2^4 orthogonal states of 4 qubit(s): chi: 4 (expected 4, tol 1e-12)
+[ok] (a) the four states |0>, |1>, |+>, |-> of one qubit (two bits written): chi: 1 (expected 1, tol 1e-12)
+[ok] (a) those four states measured in |0>,|1>: mutual information: 0.5 (expected 0.5, tol 1e-12)
+[ok] (b) Bob's half of the pair is I/2 whatever Alice does (max dev over the four operations): 1.11022302463e-16 (expected 0, tol 1e-12)
+[ok] (b) chi of what Bob holds when nothing is sent: 0 (expected 0, tol 1e-12)
+[ok] (c) the four states of superdense coding, one qubit sent: chi: 2 (expected 2, tol 1e-12)
+[ok] (c) two pairs, two qubits sent (four qubits reach Bob): chi: 4 (expected 4, tol 1e-12)
+6. A device that copies |0> and |1> does not copy |+>
+[ok] it sends |+> to the entangled pair (overlap with the pair): 1 (expected 1, tol 1e-12)
+[ok] overlap of that output with two copies of |+>: 0.5 (expected 0.5, tol 1e-12)
+7. Teleportation through a pair with depolarising noise p on Bob's half
+[ok] fidelity is 1 - 2p/3 for every state (max dev, 6 noise levels x 40 states): 1.33226762955e-15 (expected 0, tol 1e-12)
+[ok] with Z errors only the fidelity depends on the state: 1 - p(1 - <Z>^2) (max dev): 1.33226762955e-15 (expected 0, tol 1e-12)
+[ok] noise at which 1 - 2p/3 = 2/3: 0.5 (expected 0.5, tol 1e-12)
+[ok] noise at which 1 - 2p/3 = (1 + 1/sqrt(2))/2: p = 3 x*/2: 0.21966991411 (expected 0.21966991411, tol 1e-10)
+
+30/30 checks passed

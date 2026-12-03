@@ -1,0 +1,71 @@
+{
+  "what": "Optima returned by two semidefinite programs of the series, copied here so that this folder runs on its own. The code that produces them belongs to the articles on direct communication and on certified deletion.",
+  "pingpong_one_bit": [
+    {
+      "d_max": 0.0,
+      "p_guess_sdp": 0.50000039
+    },
+    {
+      "d_max": 0.05,
+      "p_guess_sdp": 0.71794496
+    },
+    {
+      "d_max": 0.1,
+      "p_guess_sdp": 0.8
+    },
+    {
+      "d_max": 0.15,
+      "p_guess_sdp": 0.85707142
+    },
+    {
+      "d_max": 0.25,
+      "p_guess_sdp": 0.9330127
+    },
+    {
+      "d_max": 0.35,
+      "p_guess_sdp": 0.9769696
+    },
+    {
+      "d_max": 0.5,
+      "p_guess_sdp": 0.99999999
+    }
+  ],
+  "certified_deletion_one_qubit": [
+    {
+      "delta_x": 0.0,
+      "sdp_z_guess": 0.5000000351045553
+    },
+    {
+      "delta_x": 0.01,
+      "sdp_z_guess": 0.5994987497317514
+    },
+    {
+      "delta_x": 0.02,
+      "sdp_z_guess": 0.6400000056907089
+    },
+    {
+      "delta_x": 0.05,
+      "sdp_z_guess": 0.7179449474099862
+    },
+    {
+      "delta_x": 0.1,
+      "sdp_z_guess": 0.8000000139099672
+    },
+    {
+      "delta_x": 0.14644660940672627,
+      "sdp_z_guess": 0.8535533910702364
+    },
+    {
+      "delta_x": 0.2,
+      "sdp_z_guess": 0.9000000007225145
+    },
+    {
+      "delta_x": 0.25,
+      "sdp_z_guess": 0.9330127023420565
+    },
+    {
+      "delta_x": 0.4,
+      "sdp_z_guess": 0.9898979463505841
+    }
+  ]
+}
