@@ -1,0 +1,712 @@
+{
+ "seed": 20261207,
+ "superdense": [
+  {
+   "p": 0.0,
+   "n": 50000,
+   "symbol_errors": 0,
+   "mi_empirical": 1.9999927818522678
+  },
+  {
+   "p": 0.02,
+   "n": 50000,
+   "symbol_errors": 1015,
+   "mi_empirical": 1.8250071955546021
+  },
+  {
+   "p": 0.05,
+   "n": 50000,
+   "symbol_errors": 2497,
+   "mi_empirical": 1.634931784337464
+  },
+  {
+   "p": 0.1,
+   "n": 50000,
+   "symbol_errors": 4997,
+   "mi_empirical": 1.372879220721945
+  },
+  {
+   "p": 0.15,
+   "n": 50000,
+   "symbol_errors": 7441,
+   "mi_empirical": 1.1573815287461917
+  },
+  {
+   "p": 0.1892896249152317,
+   "n": 50000,
+   "symbol_errors": 9407,
+   "mi_empirical": 1.0044457772458433
+  },
+  {
+   "p": 0.25,
+   "n": 50000,
+   "symbol_errors": 12367,
+   "mi_empirical": 0.8010779564884081
+  },
+  {
+   "p": 0.35,
+   "n": 50000,
+   "symbol_errors": 17532,
+   "mi_empirical": 0.5096410961608396
+  },
+  {
+   "p": 0.5,
+   "n": 50000,
+   "symbol_errors": 24904,
+   "mi_empirical": 0.21068777315367446
+  },
+  {
+   "p": 0.65,
+   "n": 50000,
+   "symbol_errors": 32421,
+   "mi_empirical": 0.03700622275686388
+  },
+  {
+   "p": 0.75,
+   "n": 50000,
+   "symbol_errors": 37680,
+   "mi_empirical": 9.213077662010454e-05
+  }
+ ],
+ "frames": [
+  {
+   "layout": "no code",
+   "p": 0.0,
+   "n": 400,
+   "intact": 400
+  },
+  {
+   "layout": "same codeword",
+   "p": 0.0,
+   "n": 400,
+   "intact": 400
+  },
+  {
+   "layout": "split",
+   "p": 0.0,
+   "n": 400,
+   "intact": 400
+  },
+  {
+   "layout": "no code",
+   "p": 0.005,
+   "n": 400,
+   "intact": 85
+  },
+  {
+   "layout": "same codeword",
+   "p": 0.005,
+   "n": 400,
+   "intact": 397
+  },
+  {
+   "layout": "split",
+   "p": 0.005,
+   "n": 400,
+   "intact": 400
+  },
+  {
+   "layout": "no code",
+   "p": 0.01,
+   "n": 400,
+   "intact": 12
+  },
+  {
+   "layout": "same codeword",
+   "p": 0.01,
+   "n": 400,
+   "intact": 381
+  },
+  {
+   "layout": "split",
+   "p": 0.01,
+   "n": 400,
+   "intact": 400
+  },
+  {
+   "layout": "no code",
+   "p": 0.02,
+   "n": 400,
+   "intact": 0
+  },
+  {
+   "layout": "same codeword",
+   "p": 0.02,
+   "n": 400,
+   "intact": 328
+  },
+  {
+   "layout": "split",
+   "p": 0.02,
+   "n": 400,
+   "intact": 396
+  },
+  {
+   "layout": "no code",
+   "p": 0.03,
+   "n": 400,
+   "intact": 0
+  },
+  {
+   "layout": "same codeword",
+   "p": 0.03,
+   "n": 400,
+   "intact": 255
+  },
+  {
+   "layout": "split",
+   "p": 0.03,
+   "n": 400,
+   "intact": 375
+  },
+  {
+   "layout": "no code",
+   "p": 0.05,
+   "n": 400,
+   "intact": 0
+  },
+  {
+   "layout": "same codeword",
+   "p": 0.05,
+   "n": 400,
+   "intact": 84
+  },
+  {
+   "layout": "split",
+   "p": 0.05,
+   "n": 400,
+   "intact": 257
+  },
+  {
+   "layout": "no code",
+   "p": 0.08,
+   "n": 400,
+   "intact": 0
+  },
+  {
+   "layout": "same codeword",
+   "p": 0.08,
+   "n": 400,
+   "intact": 4
+  },
+  {
+   "layout": "split",
+   "p": 0.08,
+   "n": 400,
+   "intact": 63
+  }
+ ],
+ "two_step": {
+  "measure the first sequence": {
+   "first_check": [
+    473,
+    2000
+   ],
+   "stopped": true
+  },
+  "replace the first sequence": {
+   "first_check": [
+    980,
+    2000
+   ],
+   "stopped": true,
+   "had_it_gone_on": {
+    "second_check": [
+     0,
+     1000
+    ],
+    "eavesdropper_names": [
+     4000,
+     4000
+    ],
+    "bob_wrong": [
+     0,
+     4000
+    ]
+   }
+  },
+  "measure the second sequence": {
+   "first_check": [
+    0,
+    2000
+   ],
+   "stopped": false,
+   "second_check": [
+    494,
+    1000
+   ],
+   "eavesdropper_names": [
+    984,
+    4000
+   ],
+   "bob_wrong": [
+    1980,
+    4000
+   ]
+  },
+  "random error on half of the second sequence": {
+   "first_check": [
+    0,
+    2000
+   ],
+   "stopped": false,
+   "second_check": [
+    502,
+    1000
+   ],
+   "bob_wrong": [
+    2043,
+    4000
+   ]
+  }
+ },
+ "pingpong": {
+  "one_bit_z": [
+   {
+    "d": 0.0,
+    "weights_IXZY": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "control_detected": [
+     0,
+     2000
+    ],
+    "eavesdropper_names": [
+     1002,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.05,
+    "weights_IXZY": [
+     0.95,
+     0.05,
+     0.0,
+     0.0
+    ],
+    "control_detected": [
+     96,
+     2000
+    ],
+    "eavesdropper_names": [
+     1467,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.1,
+    "weights_IXZY": [
+     0.9,
+     0.1,
+     0.0,
+     0.0
+    ],
+    "control_detected": [
+     209,
+     2000
+    ],
+    "eavesdropper_names": [
+     1571,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.15,
+    "weights_IXZY": [
+     0.85,
+     0.15,
+     0.0,
+     0.0
+    ],
+    "control_detected": [
+     300,
+     2000
+    ],
+    "eavesdropper_names": [
+     1702,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.25,
+    "weights_IXZY": [
+     0.75,
+     0.25,
+     0.0,
+     0.0
+    ],
+    "control_detected": [
+     486,
+     2000
+    ],
+    "eavesdropper_names": [
+     1872,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.35,
+    "weights_IXZY": [
+     0.65,
+     0.35,
+     0.0,
+     0.0
+    ],
+    "control_detected": [
+     697,
+     2000
+    ],
+    "eavesdropper_names": [
+     1946,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.5,
+    "weights_IXZY": [
+     0.5,
+     0.5,
+     0.0,
+     0.0
+    ],
+    "control_detected": [
+     970,
+     2000
+    ],
+    "eavesdropper_names": [
+     2000,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   }
+  ],
+  "two_bits_zx": [
+   {
+    "d": 0.0,
+    "weights_IXZY": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "control_detected": [
+     0,
+     2000
+    ],
+    "eavesdropper_names": [
+     492,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.05,
+    "weights_IXZY": [
+     0.9118385,
+     0.0381615,
+     0.0381615,
+     0.011838500000000002
+    ],
+    "control_detected": [
+     104,
+     2000
+    ],
+    "eavesdropper_names": [
+     1066,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.1,
+    "weights_IXZY": [
+     0.825706,
+     0.074294,
+     0.074294,
+     0.025706000000000007
+    ],
+    "control_detected": [
+     196,
+     2000
+    ],
+    "eavesdropper_names": [
+     1333,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.2,
+    "weights_IXZY": [
+     0.6594129999999999,
+     0.140587,
+     0.140587,
+     0.05941300000000002
+    ],
+    "control_detected": [
+     391,
+     2000
+    ],
+    "eavesdropper_names": [
+     1635,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.25,
+    "weights_IXZY": [
+     0.57994375,
+     0.17005625000000002,
+     0.17005625000000002,
+     0.07994374999999998
+    ],
+    "control_detected": [
+     504,
+     2000
+    ],
+    "eavesdropper_names": [
+     1756,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.35,
+    "weights_IXZY": [
+     0.43156150000000004,
+     0.2184385,
+     0.2184385,
+     0.13156149999999997
+    ],
+    "control_detected": [
+     688,
+     2000
+    ],
+    "eavesdropper_names": [
+     1907,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.5,
+    "weights_IXZY": [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    "control_detected": [
+     1027,
+     2000
+    ],
+    "eavesdropper_names": [
+     2000,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   }
+  ],
+  "two_bits_zxy": [
+   {
+    "d": 0.0,
+    "weights_IXZY": [
+     1.0,
+     0.0,
+     0.0,
+     0.0
+    ],
+    "control_detected": [
+     0,
+     2000
+    ],
+    "eavesdropper_names": [
+     470,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.05,
+    "weights_IXZY": [
+     0.925,
+     0.025,
+     0.025,
+     0.025
+    ],
+    "control_detected": [
+     86,
+     2000
+    ],
+    "eavesdropper_names": [
+     1022,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.1,
+    "weights_IXZY": [
+     0.85,
+     0.05,
+     0.05,
+     0.05
+    ],
+    "control_detected": [
+     202,
+     2000
+    ],
+    "eavesdropper_names": [
+     1272,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.2,
+    "weights_IXZY": [
+     0.7,
+     0.1,
+     0.1,
+     0.1
+    ],
+    "control_detected": [
+     396,
+     2000
+    ],
+    "eavesdropper_names": [
+     1596,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.25,
+    "weights_IXZY": [
+     0.625,
+     0.125,
+     0.125,
+     0.125
+    ],
+    "control_detected": [
+     511,
+     2000
+    ],
+    "eavesdropper_names": [
+     1707,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.35,
+    "weights_IXZY": [
+     0.4750000000000001,
+     0.175,
+     0.175,
+     0.175
+    ],
+    "control_detected": [
+     681,
+     2000
+    ],
+    "eavesdropper_names": [
+     1880,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   },
+   {
+    "d": 0.5,
+    "weights_IXZY": [
+     0.25,
+     0.25,
+     0.25,
+     0.25
+    ],
+    "control_detected": [
+     1007,
+     2000
+    ],
+    "eavesdropper_names": [
+     2000,
+     2000
+    ],
+    "bob_wrong": [
+     0,
+     2000
+    ]
+   }
+  ]
+ }
+}

@@ -1,0 +1,31 @@
+Comb formulas against a direct state-vector run of one attack
+    largest difference: guess 8.3e-17, detection 1.1e-16
+One bit, control in Z
+    d = 0.0   best guess 0.50000024   (optimal)
+    d = 0.05  best guess 0.71794496   (optimal)
+    d = 0.1   best guess 0.80000000   (optimal)
+    d = 0.15  best guess 0.85707142   (optimal)
+    d = 0.25  best guess 0.93301270   (optimal)
+    d = 0.35  best guess 0.97696960   (optimal)
+    d = 0.5   best guess 0.99999999   (optimal)
+Two bits, control in Z and X
+    d = 0.0   best guess 0.25092171   (optimal_inaccurate)
+    d = 0.05  best guess 0.52882464   (optimal)
+    d = 0.1   best guess 0.65137255   (optimal)
+    d = 0.2   best guess 0.81512814   (optimal)
+    d = 0.25  best guess 0.87332872   (optimal)
+    d = 0.35  best guess 0.95491552   (optimal)
+    d = 0.375 best guess 0.96872113   (optimal)
+    d = 0.5   best guess 1.00000000   (optimal)
+Two bits, control in Z, X and Y
+    d = 0.0   best guess 0.25051803   (optimal_inaccurate)
+    d = 0.05  best guess 0.51560360   (optimal)
+    d = 0.1   best guess 0.63423292   (optimal)
+    d = 0.2   best guess 0.79686270   (optimal)
+    d = 0.25  best guess 0.85676275   (optimal)
+    d = 0.35  best guess 0.94497110   (optimal)
+    d = 0.375 best guess 0.96086647   (optimal)
+    d = 0.5   best guess 1.00000000   (optimal)
+Two bits, control in Z only, d = 0: best guess 0.50000059   (optimal)
+Second solver (SCS), two bits, d = 0.2: Z and X 0.81513, Z, X and Y 0.79686
+saved data/c1_sdp.json

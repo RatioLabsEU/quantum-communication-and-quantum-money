@@ -7,6 +7,7 @@ Each folder holds the code and run logs of one article. A folder runs on its own
 | Folder | Article | What it covers |
 |---|---|---|
 | [`sending-what-can-be-copied-and-what-cannot/`](sending-what-can-be-copied-and-what-cannot/) | [*Sending what can be copied, and what cannot*](https://ratiolabs.eu/research/sending-what-can-be-copied-and-what-cannot/) ([Medium](https://medium.com/@ratiolabsEU/sending-what-can-be-copied-and-what-cannot-33f8a480e5ab)) | The overview of the project: how much can be read from a quantum state, why it cannot be copied, one entangled pair used in two directions, and where the two parts of the series meet |
+| [`two-bits-per-qubit-under-noise-and-under-attack/`](two-bits-per-qubit-under-noise-and-under-attack/) | [*Two bits per qubit, under noise and under attack*](https://ratiolabs.eu/research/two-bits-per-qubit-under-noise-and-under-attack/) ([Medium](https://medium.com/@ratiolabsEU/two-bits-per-qubit-under-noise-and-under-attack-e420c9885169)) | Superdense coding through noisy channels, the correlated bit errors that a classical code placed on top has to handle, and eavesdropping on the direct-communication protocols built on it |
 
 Everything was run on classical simulators. Nothing in this repository was run on quantum hardware.
 

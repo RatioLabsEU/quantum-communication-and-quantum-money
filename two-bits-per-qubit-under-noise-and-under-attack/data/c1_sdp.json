@@ -1,0 +1,138 @@
+{
+ "solver": "CLARABEL",
+ "cvxpy": "1.7.5",
+ "formula_check": {
+  "guess": 8.326672684688674e-17,
+  "detection": 1.1102230246251565e-16
+ },
+ "one_bit_z": [
+  {
+   "d": 0.0,
+   "p_guess": 0.5000002358968916,
+   "status": "optimal"
+  },
+  {
+   "d": 0.05,
+   "p_guess": 0.7179449606438877,
+   "status": "optimal"
+  },
+  {
+   "d": 0.1,
+   "p_guess": 0.8000000024904464,
+   "status": "optimal"
+  },
+  {
+   "d": 0.15,
+   "p_guess": 0.8570714224831508,
+   "status": "optimal"
+  },
+  {
+   "d": 0.25,
+   "p_guess": 0.933012704346402,
+   "status": "optimal"
+  },
+  {
+   "d": 0.35,
+   "p_guess": 0.9769696013222409,
+   "status": "optimal"
+  },
+  {
+   "d": 0.5,
+   "p_guess": 0.999999993914799,
+   "status": "optimal"
+  }
+ ],
+ "two_bits_zx": [
+  {
+   "d": 0.0,
+   "p_guess": 0.2509217058179689,
+   "status": "optimal_inaccurate"
+  },
+  {
+   "d": 0.05,
+   "p_guess": 0.5288246367026895,
+   "status": "optimal"
+  },
+  {
+   "d": 0.1,
+   "p_guess": 0.6513725456570907,
+   "status": "optimal"
+  },
+  {
+   "d": 0.2,
+   "p_guess": 0.8151281430891795,
+   "status": "optimal"
+  },
+  {
+   "d": 0.25,
+   "p_guess": 0.8733287218910107,
+   "status": "optimal"
+  },
+  {
+   "d": 0.35,
+   "p_guess": 0.9549155150866253,
+   "status": "optimal"
+  },
+  {
+   "d": 0.375,
+   "p_guess": 0.968721125198638,
+   "status": "optimal"
+  },
+  {
+   "d": 0.5,
+   "p_guess": 0.999999997261934,
+   "status": "optimal"
+  }
+ ],
+ "two_bits_zxy": [
+  {
+   "d": 0.0,
+   "p_guess": 0.25051802909723697,
+   "status": "optimal_inaccurate"
+  },
+  {
+   "d": 0.05,
+   "p_guess": 0.5156035952239524,
+   "status": "optimal"
+  },
+  {
+   "d": 0.1,
+   "p_guess": 0.6342329220347336,
+   "status": "optimal"
+  },
+  {
+   "d": 0.2,
+   "p_guess": 0.7968627004814681,
+   "status": "optimal"
+  },
+  {
+   "d": 0.25,
+   "p_guess": 0.8567627456172328,
+   "status": "optimal"
+  },
+  {
+   "d": 0.35,
+   "p_guess": 0.9449710968123416,
+   "status": "optimal"
+  },
+  {
+   "d": 0.375,
+   "p_guess": 0.9608664708969554,
+   "status": "optimal"
+  },
+  {
+   "d": 0.5,
+   "p_guess": 0.9999999981094697,
+   "status": "optimal"
+  }
+ ],
+ "two_bits_z_only_d0": {
+  "d": 0.0,
+  "p_guess": 0.5000005907649862,
+  "status": "optimal"
+ },
+ "second_solver_scs_d02": {
+  "two_bits_zx": 0.8151279459288285,
+  "two_bits_zxy": 0.7968629927503212
+ }
+}

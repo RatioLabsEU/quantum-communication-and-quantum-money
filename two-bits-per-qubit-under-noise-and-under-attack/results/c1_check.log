@@ -1,0 +1,92 @@
+1. Superdense coding through a depolarising channel
+[ok] density-matrix mutual information vs the two closed forms (max dev, 16 values of p): 6.661338148e-16 (expected 0, tol 1e-12)
+[ok] p* where the mutual information equals one bit: 0.1892896249 (expected 0.18928962, tol 5e-09)
+    1 - p* = 0.810710   4p*/3 = 0.252386
+[ok] ratio superdense / one-way at p = 0.02: 2.034723572 (expected 2.035, tol 0.0005)
+[ok] ratio superdense / one-way at p = 0.25: 2.264377204 (expected 2.264, tol 0.0005)
+[ok] ratio superdense / one-way at p = 0.65: 2.776060706 (expected 2.776, tol 0.0005)
+    ratio at p = 3/4 - 0.01: 2.973854
+    ratio at p = 3/4 - 0.001: 2.997339
+    ratio at p = 3/4 - 0.0001: 2.999733
+[ok] ratio close to p = 3/4: 2.999733378 (expected 3, tol 0.001)
+[ok] dephasing: mutual information vs 2 - h(p) (max dev): 6.661338148e-16 (expected 0, tol 1e-12)
+[ok] dephasing at p = 1/2: 1 (expected 1, tol 1e-12)
+[ok] error rate of each decoded bit at p = 0.05 is 2p/3: 0.03333333333 (expected 0.03333333333, tol 1e-12)
+[ok] same for the other bit: 0.03333333333 (expected 0.03333333333, tol 1e-12)
+[ok] both bits wrong together with probability p/3: 0.01666666667 (expected 0.01666666667, tol 1e-12)
+    if the two errors were independent: 0.001111; actual: 0.016667
+2. Frame survival with the extended Golay code [24, 12, 8]
+[ok] minimum distance of the code built here: 8 (expected 8, tol 0)
+[ok] patterns of weight <= 3, each with its own syndrome: 2325 (expected 2325, tol 0)
+[ok] patterns of weight 4 that the decoder would miscorrect instead of flagging: 0 (expected 0, tol 0)
+    frame of 56 codewords on 672 pairs; exact survival
+    p       no code (336 pairs)  same pairs   split pairs   ratio
+    0.005   0.185590             0.989240     0.999933      1.011
+    0.01    0.034153             0.955674     0.998988      1.045
+    0.02    0.001127             0.821776     0.985704      1.199
+    0.03    0.000036             0.624389     0.937267      1.501
+    0.05    0.000000             0.236611     0.673223      2.845
+    0.08    0.000000             0.017363     0.157354      9.063
+[ok] no code at p = 0.01: (1 - p)^336: 0.03415272686 (expected 0.0341527, tol 5e-08)
+    no code at p = 0.05: (1 - p)^336 = 3.27e-08
+    p = 0.05: one codeword survives with probability 0.992312 (split) and 0.974590 (same pairs)
+3. Ping-pong: Pauli probes
+[ok] one bit, Z control: (sqrt(1-d) + sqrt(d))^2 / 2 equals 1/2 + sqrt(d(1-d)) at d = 0.25: 0.9330127019 (expected 0.9330127019, tol 1e-12)
+[ok] overlap 1 - 2d gives the guessing probability 1/2 + sqrt(d(1-d)): 0.9330127019 (expected 0.9330127019, tol 1e-12)
+[ok] and the Holevo information h(d) of Bostrom and Felbinger, at d = 0.25: 0.8112781245 (expected 0.8112781245, tol 1e-12)
+    h(0.25) = 0.811278
+[ok] two bits: guess 1/4 with no detection allowed, both controls: 0.25 (expected 0.25, tol 1e-12)
+[ok] two bits, Z/X control: certainty needs d = 1/2: 1 (expected 1, tol 1e-05)
+[ok] two bits, Z/X/Y control: certainty needs d = 1/2: 1 (expected 1, tol 1e-12)
+    two bits, Z/X control at d = 3/8: 0.968721
+    detection rate caused by honest depolarising noise p = 0.05 in any basis: 0.033333
+    best guess at that tolerance: one bit 0.6795; two bits 0.4747 (Z/X), 0.4637 (Z/X/Y)
+[ok] two bits, Z/X control: assuming wX = wZ loses nothing (d = 0.2, grid): 0.8151279047 (expected 0.8151281613, tol 2e-05)
+[ok] one bit, controlled-inverse Pauli return: Bob message error (7 values of d): 6.661338148e-16 (expected 0, tol 1e-12)
+[ok] one bit, controlled-inverse Pauli return: matches control d and optimal guess: 5.551115123e-16 (expected 0, tol 1e-10)
+[ok] two bits, Z/X controlled-inverse Pauli return: Bob message error (7 values of d): 4.440892099e-16 (expected 0, tol 1e-12)
+[ok] two bits, Z/X controlled-inverse Pauli return: matches control d and optimal guess: 3.330669074e-16 (expected 0, tol 1e-10)
+[ok] two bits, Z/X/Y controlled-inverse Pauli return: Bob message error (7 values of d): 3.330669074e-16 (expected 0, tol 1e-12)
+[ok] two bits, Z/X/Y controlled-inverse Pauli return: matches control d and optimal guess: 2.775557562e-16 (expected 0, tol 1e-10)
+[ok] two bits, Z control only: Z probe unseen, both bits named with probability 1/2, Bob error 0 (max dev): 2.220446049e-16 (expected 0, tol 1e-12)
+4. Semidefinite programs of c1_sdp.py against the Pauli probes of this script
+    comb formulas against a direct run, largest difference: guess 8.3e-17, detection 1.1e-16
+[ok] one bit: optimum vs 1/2 + sqrt(d(1-d)) (max diff, 7 values of d): 2.358968916e-07 (expected 0, tol 1e-06)
+[ok] two bits, Z/X control: optimum vs best Pauli probe (6 values of d, max diff): 1.820402928e-08 (expected 0, tol 1e-06)
+[ok] two bits, Z/X/Y control: optimum vs equal-weight Pauli probe (6 values of d, max diff): 3.821779559e-09 (expected 0, tol 1e-06)
+[ok] two bits, both controls: optimum at d = 1/2 (min over the two): 0.9999999973 (expected 1, tol 1e-06)
+[ok] two bits, Z control only, d = 0: optimum 1/2, one bit for free: 0.5000005908 (expected 0.5, tol 1e-05)
+    at d = 0 the solver returns Z/X 0.250922 (optimal_inaccurate), Z/X/Y 0.250518 (optimal_inaccurate); exact value 0.25
+    second solver (SCS) at d = 0.2: Z/X 0.81513, Z/X/Y 0.79686
+    d      Z/X       Z/X/Y     difference
+    0.05   0.528825  0.515604  0.013221
+    0.1    0.651373  0.634233  0.017140
+    0.2    0.815128  0.796863  0.018265
+    0.25   0.873329  0.856763  0.016566
+    0.35   0.954916  0.944971  0.009944
+    largest difference on a fine grid: 0.018640 at d = 0.165
+5. Sampled runs of c1_runs.py: 99.9% intervals around the exact values
+    p = 0.1893: 9,407 of 50,000 symbols wrong, expected 9,464.5
+[ok] superdense coding: symbol errors of the 11 noise levels inside (max distance): 0 (expected 0, tol 1e-12)
+    p = 0.05, no code: 0 of 400 frames intact, exact 0.000000
+    p = 0.05, same codeword: 84 of 400 frames intact, exact 0.236611
+    p = 0.05, split: 257 of 400 frames intact, exact 0.673223
+[ok] frames: intact counts of the 21 points inside (max distance): 0 (expected 0, tol 1e-12)
+    two-step protocol (table of section 3.1); in brackets, the expected rate
+    sessions stopped at the first check: ['measure the first sequence', 'replace the first sequence']
+    measure the first sequence, first check wrong: 473 of 2,000 (0.25); 99.9% interval [0.2067, 0.2691]
+    replace the first sequence, first check wrong: 980 of 2,000 (0.5); 99.9% interval [0.4534, 0.5267]
+    replace the first sequence, had the session gone on: both bits named: 4,000 of 4,000 (1); 99.9% interval [0.9973, 1.0000]
+    replace the first sequence, had the session gone on: second check wrong: 0 of 1,000 (0); 99.9% interval [0.0000, 0.0107]
+    measure the second sequence, first check wrong: 0 of 2,000 (0); 99.9% interval [0.0000, 0.0054]
+    measure the second sequence, second check wrong: 494 of 1,000 (0.5); 99.9% interval [0.4423, 0.5458]
+    measure the second sequence, both bits named: 984 of 4,000 (0.25); 99.9% interval [0.2243, 0.2691]
+    measure the second sequence, Bob's pairs wrong: 1,980 of 4,000 (0.5); 99.9% interval [0.4690, 0.5210]
+    random error on half of the second sequence, first check wrong: 0 of 2,000 (0); 99.9% interval [0.0000, 0.0054]
+    random error on half of the second sequence, second check wrong: 502 of 1,000 (0.5); 99.9% interval [0.4502, 0.5537]
+    random error on half of the second sequence, Bob's pairs wrong: 2,043 of 4,000 (0.5); 99.9% interval [0.4847, 0.5367]
+[ok] two-step: the 11 counts of the table and text inside (max distance): 1.110223025e-16 (expected 0, tol 1e-12)
+[ok] ping-pong attack circuits: detections and guesses of the 21 points inside (max distance): 2.220446049e-16 (expected 0, tol 1e-12)
+[ok] ping-pong attack circuits: Bob's wrong message runs, all points: 0 (expected 0, tol 0)
+
+39/39 checks passed

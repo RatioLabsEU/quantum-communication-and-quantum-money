@@ -1,0 +1,62 @@
+1. Superdense coding, 50,000 pairs per noise level
+    p = 0.000000: 0 symbols wrong (expected 0.0), information 2.0000 bits
+    p = 0.020000: 1,015 symbols wrong (expected 1,000.0), information 1.8250 bits
+    p = 0.050000: 2,497 symbols wrong (expected 2,500.0), information 1.6349 bits
+    p = 0.100000: 4,997 symbols wrong (expected 5,000.0), information 1.3729 bits
+    p = 0.150000: 7,441 symbols wrong (expected 7,500.0), information 1.1574 bits
+    p = 0.189290: 9,407 symbols wrong (expected 9,464.5), information 1.0044 bits
+    p = 0.250000: 12,367 symbols wrong (expected 12,500.0), information 0.8011 bits
+    p = 0.350000: 17,532 symbols wrong (expected 17,500.0), information 0.5096 bits
+    p = 0.500000: 24,904 symbols wrong (expected 25,000.0), information 0.2107 bits
+    p = 0.650000: 32,421 symbols wrong (expected 32,500.0), information 0.0370 bits
+    p = 0.750000: 37,680 symbols wrong (expected 37,500.0), information 0.0001 bits
+2. Frames of 672 bits, 400 per point
+    no code        p = 0.0    400 of 400 intact
+    same codeword  p = 0.0    400 of 400 intact
+    split          p = 0.0    400 of 400 intact
+    no code        p = 0.005   85 of 400 intact
+    same codeword  p = 0.005  397 of 400 intact
+    split          p = 0.005  400 of 400 intact
+    no code        p = 0.01    12 of 400 intact
+    same codeword  p = 0.01   381 of 400 intact
+    split          p = 0.01   400 of 400 intact
+    no code        p = 0.02     0 of 400 intact
+    same codeword  p = 0.02   328 of 400 intact
+    split          p = 0.02   396 of 400 intact
+    no code        p = 0.03     0 of 400 intact
+    same codeword  p = 0.03   255 of 400 intact
+    split          p = 0.03   375 of 400 intact
+    no code        p = 0.05     0 of 400 intact
+    same codeword  p = 0.05    84 of 400 intact
+    split          p = 0.05   257 of 400 intact
+    no code        p = 0.08     0 of 400 intact
+    same codeword  p = 0.08     4 of 400 intact
+    split          p = 0.08    63 of 400 intact
+3. Two-step protocol
+    measure the first sequence: {"first_check": [473, 2000], "stopped": true}
+    replace the first sequence: {"first_check": [980, 2000], "stopped": true, "had_it_gone_on": {"second_check": [0, 1000], "eavesdropper_names": [4000, 4000], "bob_wrong": [0, 4000]}}
+    measure the second sequence: {"first_check": [0, 2000], "stopped": false, "second_check": [494, 1000], "eavesdropper_names": [984, 4000], "bob_wrong": [1980, 4000]}
+    random error on half of the second sequence: {"first_check": [0, 2000], "stopped": false, "second_check": [502, 1000], "bob_wrong": [2043, 4000]}
+4. Ping-pong, Pauli-probe attack, 2,000 control and 2,000 message runs per point
+    one_bit_z     d = 0.0   detected    0, named 1002, Bob wrong 0
+    one_bit_z     d = 0.05  detected   96, named 1467, Bob wrong 0
+    one_bit_z     d = 0.1   detected  209, named 1571, Bob wrong 0
+    one_bit_z     d = 0.15  detected  300, named 1702, Bob wrong 0
+    one_bit_z     d = 0.25  detected  486, named 1872, Bob wrong 0
+    one_bit_z     d = 0.35  detected  697, named 1946, Bob wrong 0
+    one_bit_z     d = 0.5   detected  970, named 2000, Bob wrong 0
+    two_bits_zx   d = 0.0   detected    0, named  492, Bob wrong 0
+    two_bits_zx   d = 0.05  detected  104, named 1066, Bob wrong 0
+    two_bits_zx   d = 0.1   detected  196, named 1333, Bob wrong 0
+    two_bits_zx   d = 0.2   detected  391, named 1635, Bob wrong 0
+    two_bits_zx   d = 0.25  detected  504, named 1756, Bob wrong 0
+    two_bits_zx   d = 0.35  detected  688, named 1907, Bob wrong 0
+    two_bits_zx   d = 0.5   detected 1027, named 2000, Bob wrong 0
+    two_bits_zxy  d = 0.0   detected    0, named  470, Bob wrong 0
+    two_bits_zxy  d = 0.05  detected   86, named 1022, Bob wrong 0
+    two_bits_zxy  d = 0.1   detected  202, named 1272, Bob wrong 0
+    two_bits_zxy  d = 0.2   detected  396, named 1596, Bob wrong 0
+    two_bits_zxy  d = 0.25  detected  511, named 1707, Bob wrong 0
+    two_bits_zxy  d = 0.35  detected  681, named 1880, Bob wrong 0
+    two_bits_zxy  d = 0.5   detected 1007, named 2000, Bob wrong 0
+saved data/c1_runs.json
